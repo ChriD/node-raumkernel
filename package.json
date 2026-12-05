@@ -19,8 +19,7 @@
     "raumfeld"
   ],
   "dependencies": {
-    "bonjour": "^3.5.0",    
-    "node-fetch": "^3.3.0",
+    "bonjour": "^3.5.0",
     "node-ssdp": "^3.2.0",
     "query-string": "^4.3.2",
     "request": "^2.79.0",
